@@ -1,6 +1,6 @@
 # Hey, I'm Valerian 👋
 
-**Final Year CS Student** | 
+**Final Year CS Student** | Intern At Chargebee
 
 Building scalable systems, ML pipelines, and developer tools.
 
@@ -22,6 +22,7 @@ Building scalable systems, ML pipelines, and developer tools.
 
 ### [AI Diagnostic Orchestrator](https://github.com/valerian060/AI-Diagnostic-Orchestrator)
 **LangGraph · FastAPI · React · Qdrant · YOLO**
+[Try it out.](https://diag-frontend-vercel.vercel.app/)
 
 Stateful multi-domain diagnostic engine with workflow routing through clarification, staging, and RAG-based nodes. Hybrid retrieval combines dense embeddings with structured signals. Integrating YOLO models ground diagnosis in detected components.
 
